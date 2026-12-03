@@ -5,6 +5,18 @@ import java.awt.geom.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * A Java Swing level editor that demonstrates a build capacity bar
+ * inspired by Fallout 4's settlement building system.
+ *
+ * <p>University of St. Thomas
+ * <br>SEIS 606 — Vibe Coding, Fall 2026
+ * <br>Assignment: Reverse Engineer Activity
+ * <br>Project: BuildStatusBar
+ * <br>Date: December 2, 2026
+ *
+ * @author Scott Zastrow
+ */
 public final class LevelCapacityEditor extends JPanel {
     private static final int LIMIT = 20;
     private static final int RADIUS = 20;
