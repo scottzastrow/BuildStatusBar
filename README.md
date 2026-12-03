@@ -6,6 +6,8 @@
 - **Assignment:** Reverse Engineer Activity
 - **Date:** December 2, 2026
 
+I built this prototype during a 20-minute coding challenge for the Reverse Engineer Activity.
+
 A standalone Java Swing level editor with single-shape and area-fill placement,
 a 20-shape capacity indicator, reset, and light/dark modes.
 
