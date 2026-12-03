@@ -1,5 +1,10 @@
 # Level Capacity Editor
 
+- **Author:** Scott Zastrow
+- **University:** University of St. Thomas
+- **Course:** SEIS 606 — Vibe Coding, Fall 2026
+- **Assignment:** Reverse Engineer Activity
+
 A standalone Java Swing level editor with single-shape and area-fill placement,
 a 20-shape capacity indicator, reset, and light/dark modes.
 
